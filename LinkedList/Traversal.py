@@ -1,0 +1,1 @@
+# Traversal of linked list , loop .length and other in python
